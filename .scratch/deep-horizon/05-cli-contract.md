@@ -1,6 +1,6 @@
 # deep-horizon CLI contract (HL-05)
 
-Status: draft for review
+Status: locked/live
 Date: 2026-09-08
 Sources: HL-03 rounds 1–4, HL-04, HL-01/02/09/10 research.
 
