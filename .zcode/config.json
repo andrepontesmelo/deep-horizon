@@ -8,7 +8,9 @@
           "hooks": [
             {
               "type": "command",
-              "command": "\"$(npm root -g)/deep-horizon/adapters/zcode/session-start\""
+              "command": "\"$(npm root -g)/deep-horizon/adapters/zcode/session-start\"",
+              "enabled": true,
+              "timeout": 60
             }
           ]
         }
